@@ -5,6 +5,7 @@ import Sidebar from './components/Sidebar'
 
 import Home from './pages/Home'
 import Portfolio from './pages/Portfolio'
+import ProjectDetail from './pages/ProjectDetail'
 
 import './App.css'
 
@@ -18,8 +19,20 @@ function App() {
 
         <main>
           <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/portfolio" element={<Portfolio />} />
+            <Route
+              path="/"
+              element={<Home />}
+            />
+
+            <Route
+              path="/portfolio"
+              element={<Portfolio />}
+            />
+
+            <Route
+              path="/portfolio/:projectId"
+              element={<ProjectDetail />}
+            />
           </Routes>
         </main>
       </div>

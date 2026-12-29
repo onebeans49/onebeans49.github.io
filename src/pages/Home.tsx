@@ -1,4 +1,14 @@
+import { Link } from 'react-router'
+
+import { experiences } from '../data/experience'
+import { projects } from '../data/projects'
+
+import './Home.css'
+
 function Home() {
+  const featuredProjects = projects.filter(
+    (project) => project.featured
+  )
   return (
     <>
       <h1>Wonbin Choi — AI Engineer</h1>
@@ -10,10 +20,71 @@ function Home() {
 
       <section>
         <h2>Experience</h2>
+
+        <div className="experience-list">
+          {experiences.map((experience) => (
+            <article
+              key={experience.id}
+              className="experience-item"
+            >
+              <div className="experience-header">
+                <h3>{experience.company}</h3>
+
+                <span className="experience-period">
+                  {experience.period}
+                </span>
+              </div>
+
+              <p className="experience-position">
+                {experience.position}
+              </p>
+
+              <ul className="experience-responsibilities">
+                {experience.responsibilities.map((responsibility) => (
+                  <li key={responsibility}>
+                    {responsibility}
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
       </section>
 
       <section>
         <h2>Projects</h2>
+        <section>
+          <h2>Projects</h2>
+
+          <div className="project-list">
+            {featuredProjects.map((project) => (
+              <article
+                key={project.id}
+                className="project-item"
+              >
+                <h3>
+                  <Link
+                    to={`/portfolio/${project.id}`}
+                    className="project-title"
+                  >
+                    {project.title}
+                  </Link>
+                </h3>
+
+                <p className="project-summary">
+                  {project.summary}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          <Link
+            to="/portfolio"
+            className="view-all-projects"
+          >
+            View all projects →
+          </Link>
+        </section>
       </section>
 
       <section>

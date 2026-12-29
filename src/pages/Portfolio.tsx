@@ -1,22 +1,50 @@
+import { Link } from 'react-router'
+
+import { projects } from '../data/projects'
+
+import './Portfolio.css'
+
 function Portfolio() {
   return (
     <>
       <h1>Portfolio</h1>
 
-      <section>
-        <h2>장애인전용주차구역 AI 영상 관제 시스템</h2>
-        <p>Computer Vision · OCR · Edge AI</p>
-      </section>
+      <div className="portfolio-list">
+        {projects.map((project) => (
+          <article
+            key={project.id}
+            className="portfolio-item"
+          >
+            <h2>
+              <Link
+                to={`/portfolio/${project.id}`}
+                className="portfolio-title"
+              >
+                {project.title}
+              </Link>
+            </h2>
 
-      <section>
-        <h2>스마트팩토리 공정 품질 예측 시스템</h2>
-        <p>Machine Learning · Explainable AI</p>
-      </section>
+            <p className="portfolio-category">
+              {project.category}
+            </p>
 
-      <section>
-        <h2>NewsBrief</h2>
-        <p>NLP · Transformer</p>
-      </section>
+            <p className="portfolio-summary">
+              {project.summary}
+            </p>
+
+            <div className="technology-list">
+              {project.technologies.map((technology) => (
+                <span
+                  key={technology}
+                  className="technology-tag"
+                >
+                  {technology}
+                </span>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
     </>
   )
 }

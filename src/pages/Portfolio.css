@@ -1,0 +1,73 @@
+.portfolio-list {
+  display: flex;
+  flex-direction: column;
+
+  margin-top: 24px;
+}
+
+.portfolio-item {
+  padding: 30px 0;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.portfolio-item:first-child {
+  padding-top: 0;
+}
+
+.portfolio-item h2 {
+  margin: 0;
+
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.portfolio-title {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.portfolio-title:hover {
+  text-decoration: underline;
+}
+
+.portfolio-category {
+  margin: 6px 0 12px;
+
+  font-size: 15px;
+  color: var(--sub-text-color);
+}
+
+.portfolio-summary {
+  margin: 0 0 16px;
+
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.technology-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.technology-tag {
+  padding: 4px 10px;
+
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+
+  background-color: var(--profile-bg-color);
+  color: var(--link-color);
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+main .project-detail-title {
+  margin-top: 24px;
+  margin-bottom: 8px;
+
+  font-size: 28px;
+  line-height: 1.5;
+}
