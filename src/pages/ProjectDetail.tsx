@@ -19,7 +19,7 @@ function ProjectDetail() {
         <p>해당 프로젝트를 찾을 수 없습니다.</p>
 
         <Link to="/portfolio" className="portfolio-title">
-          ← Back to Portfolio
+          ← Back to Projects
         </Link>
       </>
     )
@@ -28,36 +28,23 @@ function ProjectDetail() {
   return (
     <>
       <Link to="/portfolio" className="portfolio-title">
-        ← Back to Portfolio
+        ← Back to Projects
       </Link>
 
       <h1 className="project-detail-title">
         {project.title}
       </h1>
 
-      <p className="portfolio-category">
-        {project.category}
-      </p>
+      {project.period && (
+        <p className="portfolio-period">
+          Period: {project.period}
+        </p>
+      )}
 
       <section>
         <h2>Overview</h2>
 
         <p>{project.summary}</p>
-      </section>
-
-      <section>
-        <h2>Tech Stack</h2>
-
-        <div className="technology-list">
-          {project.technologies.map((technology) => (
-            <span
-              key={technology}
-              className="technology-tag"
-            >
-              {technology}
-            </span>
-          ))}
-        </div>
       </section>
     </>
   )

@@ -1,73 +1,61 @@
+/* Project List */
+
 .portfolio-list {
   display: flex;
   flex-direction: column;
+  gap: 44px;
 
-  margin-top: 24px;
-}
-
-.portfolio-item {
-  padding: 30px 0;
-
-  border-bottom: 1px solid var(--border-color);
-}
-
-.portfolio-item:first-child {
-  padding-top: 0;
+  margin-top: 36px;
+  margin-bottom: 80px;
 }
 
 .portfolio-item h2 {
-  margin: 0;
+  margin: 0 0 10px;
 
   font-size: 23px;
   font-weight: 600;
+  line-height: 1.5;
 }
 
 .portfolio-title {
   color: var(--accent-color);
-  text-decoration: none;
+
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+
+  transition: color 0.2s;
 }
 
 .portfolio-title:hover {
-  text-decoration: underline;
-}
-
-.portfolio-category {
-  margin: 6px 0 12px;
-
-  font-size: 15px;
-  color: var(--sub-text-color);
+  color: var(--heading-color);
 }
 
 .portfolio-summary {
-  margin: 0 0 16px;
+  margin: 0;
 
-  font-size: 16px;
-  line-height: 1.7;
+  font-size: 17px;
+  line-height: 1.8;
+
+  color: var(--text-color);
 }
 
-.technology-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
+.portfolio-period {
+  margin: 4px 0 0;
 
-.technology-tag {
-  padding: 4px 10px;
-
-  border: 1px solid var(--border-color);
-  border-radius: 5px;
-
-  background-color: var(--profile-bg-color);
-  color: var(--link-color);
-
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 500;
+
+  color: var(--date-color);
 }
+
+
+/* Project Detail */
 
 main .project-detail-title {
-  margin-top: 24px;
+  margin-top: 28px;
   margin-bottom: 8px;
 
-  font-size: 28px;
+  font-size: 30px;
   line-height: 1.5;
 }

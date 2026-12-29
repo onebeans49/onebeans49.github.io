@@ -2,6 +2,7 @@ export type Project = {
   id: string
   title: string
   summary: string
+  period?: string
   category: string
   technologies: string[]
   featured: boolean
@@ -14,7 +15,9 @@ export const projects: Project[] = [
     title: '장애인전용주차구역 AI 영상 관제 시스템',
 
     summary:
-      'CCTV 영상 기반 주차 위반 및 이상 상황 감지, 차량번호 인식 모델 개발',
+      'CCTV 영상에서 차량의 주차 상태와 이상 상황을 감지하고 차량번호를 인식하는 실시간 영상 관제 시스템 개발',
+
+    period: '2025.06 - 2025.11',
 
     category: 'Computer Vision · OCR · Edge AI',
 
@@ -37,38 +40,46 @@ export const projects: Project[] = [
     title: '스마트팩토리 공정 품질 예측 시스템',
 
     summary:
-      '제조 공정 데이터 기반 제품 품질 예측 및 주요 영향 요인 분석',
+      '제조 공정 데이터를 활용한 제품별 합격 확률 예측 및 품질에 영향을 미치는 주요 공정 변수 분석',
+
+    period: '2024.06 - 2024.07',
 
     category: 'Machine Learning · Explainable AI',
 
     technologies: [
       'Python',
-      'Pandas',
-      'Scikit-learn',
+      'pandas',
+      'scikit-learn',
+      'Random Forest',
+      'SHAP',
+      'DiCE',
+      'MySQL',
     ],
 
     featured: true,
   },
 
   {
-    id: 'newsbrief',
+  id: 'newsbrief',
 
-    title: 'NewsBrief',
+  title: 'NewsBrief — 한국어 뉴스 기사 요약 및 제목 생성',
 
-    summary:
-      '한국어 뉴스 기사 요약 및 제목 생성을 위한 자연어처리 모델 개발',
+  summary:
+    '한국어 뉴스 기사 본문 또는 URL을 입력하면 핵심 내용을 요약하고 제목을 생성하는 웹 서비스 개발',
 
-    category: 'Natural Language Processing · Transformer',
+  period: '2024.10 - 2024.12',
 
-    technologies: [
-      'Python',
-      'PyTorch',
-      'Hugging Face',
-      'Transformers',
-      'T5',
-      'KE-T5',
-    ],
+  category: 'Natural Language Processing · Transformer',
 
-    featured: true,
-  },
+  technologies: [
+    'Python',
+    'PyTorch',
+    'Hugging Face',
+    'Transformers',
+    'T5',
+    'KE-T5',
+  ],
+
+  featured: true,
+},
 ]

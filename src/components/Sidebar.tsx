@@ -29,10 +29,10 @@ function Sidebar() {
 
                 <a
                     className="profile-item"
-                    href="mailto:onebeans49@gmail.com"
+                    href="mailto:onebeans@naver.com"
                 >
                     <FiMail />
-                    <span>Email</span>
+                    <span>onebeans@naver.com</span>
                 </a>
 
                 <a

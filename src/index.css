@@ -1,34 +1,92 @@
 :root {
-  --bg-color: #ffffff;
-  --text-color: #333333;
-  --link-color: #444444;
-  --sub-text-color: #666666;
-  --border-color: #eeeeee;
-  --accent-color: #087f8c;
-  --profile-bg-color: #f0f2f5;
+  /* Light Mode */
+
+  --bg-color: #faf8f3;
+  --text-color: #383631;
+  --heading-color: #493b32;
+  --link-color: #504a43;
+  --sub-text-color: #716b63;
+  --border-color: #e3ddd2;
+  --accent-color: #216b63;
+  --date-color: #886445;
+  --profile-bg-color: #eee9df;
+
+  /* Typography */
+
+  --font-family: 'Pretendard Variable', 'Malgun Gothic', sans-serif;
+
+  --font-size-title: 32px;
+  --font-size-section: 26px;
+  --font-size-body: 16px;
+  --font-size-small: 15px;
+
+  /* Layout */
+
+  --content-width: 1200px;
+  --header-height: 70px;
+  --section-spacing: 48px;
+  --page-padding: 30px;
 }
 
 :root[data-theme='dark'] {
-  --bg-color: #1a1b1e;
-  --text-color: #e5e7eb;
-  --link-color: #d1d5db;
-  --sub-text-color: #a1a1aa;
-  --border-color: #35363a;
-  --accent-color: #5eead4;
-  --profile-bg-color: #2c2d31;
+  --bg-color: #22211f;
+  --text-color: #e8e4dc;
+  --heading-color: #f3e9dc;
+  --link-color: #d8d2c8;
+  --sub-text-color: #b0aaa1;
+  --border-color: #423f39;
+  --accent-color: #85c5b5;
+  --date-color: #d2ae87;
+  --profile-bg-color: #322f2a;
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-padding-top: calc(var(--header-height) + 20px);
+}
+
 body {
   margin: 0;
+
   background-color: var(--bg-color);
   color: var(--text-color);
 
-  font-family: Arial, 'Malgun Gothic', sans-serif;
-  line-height: 1.6;
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+  font-weight: 400;
+
+  line-height: 1.75;
+  letter-spacing: -0.015em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 
   transition: background-color 0.3s, color 0.3s;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--heading-color);
+
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+a {
+  text-underline-offset: 4px;
+}
+
+::selection {
+  background-color: var(--accent-color);
+  color: var(--bg-color);
 }

@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 
 import { experiences } from '../data/experience'
 import { projects } from '../data/projects'
-import { skills, education, certifications } from '../data/profile'
+import { education, certifications } from '../data/profile'
 
 import './Home.css'
 
@@ -13,12 +13,19 @@ function Home() {
 
   return (
     <>
-      <h1>Wonbin Choi — AI Engineer</h1>
+      <section className="about-section">
+        <h1>About Me</h1>
 
-      <p>
-        에이비에이치와 지아이랩에서 연구원으로 근무하며
-        AI 모델을 개발한 최원빈입니다.
-      </p>
+        <p className="about-intro">
+          안녕하세요. AI 모델을 개발해 온 최원빈입니다.
+        </p>
+
+        <p className="about-description">
+          이미지, 텍스트, 제조 공정 데이터 등 다양한 형태의 데이터를 다루며,
+          데이터 분석과 전처리부터 머신러닝·딥러닝 모델의 학습 및 검증,
+          응용 프로그램 개발까지 담당했습니다.
+        </p>
+      </section>
 
       <section>
         <h2>Experience</h2>
@@ -49,60 +56,6 @@ function Home() {
                 ))}
               </ul>
             </article>
-          ))}
-        </div>
-      </section>
-
-      <section>
-        <h2>Projects</h2>
-
-        <div className="project-list">
-          {featuredProjects.map((project) => (
-            <article
-              key={project.id}
-              className="project-item"
-            >
-              <h3>
-                <Link
-                  to={`/portfolio/${project.id}`}
-                  className="project-title"
-                >
-                  {project.title}
-                </Link>
-              </h3>
-
-              <p className="project-summary">
-                {project.summary}
-              </p>
-            </article>
-          ))}
-        </div>
-
-        <Link
-          to="/portfolio"
-          className="view-all-projects"
-        >
-          View all projects →
-        </Link>
-      </section>
-
-      <section>
-        <h2>Technical Skills</h2>
-
-        <div className="skill-list">
-          {skills.map((skill) => (
-            <div
-              key={skill.category}
-              className="skill-item"
-            >
-              <strong className="skill-category">
-                {skill.category}
-              </strong>
-
-              <span className="skill-values">
-                {skill.items.join(', ')}
-              </span>
-            </div>
           ))}
         </div>
       </section>
@@ -151,6 +104,39 @@ function Home() {
             </div>
           ))}
         </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+
+        <div className="project-list">
+          {featuredProjects.map((project) => (
+            <article
+              key={project.id}
+              className="project-item"
+            >
+              <h3>
+                <Link
+                  to={`/portfolio/${project.id}`}
+                  className="project-title"
+                >
+                  {project.title}
+                </Link>
+              </h3>
+
+              <p className="project-summary">
+                {project.summary}
+              </p>
+            </article>
+          ))}
+        </div>
+
+        <Link
+          to="/portfolio"
+          className="view-all-projects"
+        >
+          View all projects →
+        </Link>
       </section>
     </>
   )

@@ -7,7 +7,7 @@ import './Portfolio.css'
 function Portfolio() {
   return (
     <>
-      <h1>Portfolio</h1>
+      <h1>Projects</h1>
 
       <div className="portfolio-list">
         {projects.map((project) => (
@@ -24,24 +24,15 @@ function Portfolio() {
               </Link>
             </h2>
 
-            <p className="portfolio-category">
-              {project.category}
-            </p>
-
             <p className="portfolio-summary">
               {project.summary}
             </p>
 
-            <div className="technology-list">
-              {project.technologies.map((technology) => (
-                <span
-                  key={technology}
-                  className="technology-tag"
-                >
-                  {technology}
-                </span>
-              ))}
-            </div>
+            {project.period && (
+              <p className="portfolio-period">
+                Period: {project.period}
+              </p>
+            )}
           </article>
         ))}
       </div>

@@ -1,56 +1,58 @@
 .sidebar {
   position: sticky;
-  top: 110px;
+  top: calc(var(--header-height) + 40px);
+
   align-self: start;
 }
 
 .profile-image {
+  display: block;
+
   width: 180px;
   height: 180px;
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
   border-radius: 50%;
-  background-color: var(--profile-bg-color);
-
-  font-size: 48px;
-  font-weight: 600;
-  color: var(--sub-text-color);
 
   object-fit: cover;
+  object-position: center;
+
+  background-color: var(--profile-bg-color);
 
   transition: background-color 0.3s;
 }
 
 .sidebar h2 {
-  margin-top: 20px;
-  margin-bottom: 5px;
+  margin: 22px 0 6px;
 
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 700;
 }
 
 .profile-job {
   margin: 0;
-  font-size: 15px;
+
+  font-size: 16px;
+  font-weight: 400;
+
   color: var(--sub-text-color);
 }
 
 .profile-links {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  margin-top: 25px;
+  gap: 13px;
+
+  margin-top: 26px;
 }
 
 .profile-item {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 
-  font-size: 14px;
+  width: fit-content;
+
+  font-size: var(--font-size-small);
   color: var(--link-color);
   text-decoration: none;
 
@@ -58,7 +60,10 @@
 }
 
 .profile-item svg {
-  font-size: 17px;
+  flex-shrink: 0;
+
+  font-size: 18px;
+  color: var(--accent-color);
 }
 
 a.profile-item:hover {

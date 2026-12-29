@@ -1,7 +1,3 @@
-export type Skill = {
-  category: string
-  items: string[]
-}
 
 export type Education = {
   name: string
@@ -13,41 +9,6 @@ export type Certification = {
   name: string
   date: string
 }
-
-export const skills: Skill[] = [
-  {
-    category: 'Languages',
-    items: ['Python', 'SQL'],
-  },
-  {
-    category: 'Machine Learning',
-    items: ['scikit-learn', 'Random Forest', 'SHAP', 'DiCE'],
-  },
-  {
-    category: 'Deep Learning',
-    items: ['PyTorch', 'TensorFlow', 'Keras'],
-  },
-  {
-    category: 'Computer Vision',
-    items: ['OpenCV', 'YOLO', 'ByteTrack', 'PaddleOCR'],
-  },
-  {
-    category: 'NLP',
-    items: ['Hugging Face Transformers', 'T5', 'KE-T5'],
-  },
-  {
-    category: 'Data Analysis',
-    items: ['NumPy', 'pandas'],
-  },
-  {
-    category: 'Deployment',
-    items: ['ONNX', 'TensorRT', 'NVIDIA Jetson', 'Flask'],
-  },
-  {
-    category: 'Database',
-    items: ['MySQL'],
-  },
-]
 
 export const education: Education[] = [
   {

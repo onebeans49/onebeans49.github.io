@@ -1,3 +1,36 @@
+/* About Me */
+
+.about-section {
+  margin-top: 0;
+}
+
+.about-section h1 {
+  margin: 0 0 20px;
+  padding-bottom: 10px;
+
+  font-size: var(--font-size-section);
+  font-weight: 700;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-intro {
+  margin: 0 0 8px;
+
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.about-description {
+  margin: 0;
+
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+
+/* Experience */
+
 .experience-list {
   display: flex;
   flex-direction: column;
@@ -19,15 +52,6 @@
 
   font-size: 24px;
   font-weight: 600;
-
-  color: var(--text-color);
-}
-
-.experience-period {
-  font-size: 14px;
-  color: var(--sub-text-color);
-
-  white-space: nowrap;
 }
 
 .experience-position {
@@ -41,8 +65,8 @@
   margin: 0;
   padding-left: 22px;
 
-  font-size: 15px;
-  line-height: 1.9;
+  font-size: var(--font-size-body);
+  line-height: 1.8;
 }
 
 .experience-responsibilities li {
@@ -50,87 +74,7 @@
 }
 
 .experience-responsibilities li::marker {
-  color: var(--sub-text-color);
-}
-
-.project-list {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-
-  margin-top: 24px;
-}
-
-.project-item h3 {
-  margin: 0;
-
-  font-size: 20px;
-  font-weight: 600;
-}
-
-.project-title {
   color: var(--accent-color);
-  text-decoration: none;
-
-  transition: opacity 0.2s;
-}
-
-.project-title:hover {
-  text-decoration: underline;
-  opacity: 0.8;
-}
-
-.project-summary {
-  margin: 6px 0 0;
-
-  font-size: 16px;
-  line-height: 1.7;
-  color: var(--text-color);
-}
-
-.view-all-projects {
-  display: inline-block;
-
-  margin-top: 28px;
-
-  font-size: 15px;
-  font-weight: 500;
-  color: var(--accent-color);
-
-  text-decoration: none;
-}
-
-.view-all-projects:hover {
-  text-decoration: underline;
-}
-/* Technical Skills */
-
-.skill-list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-
-  margin-top: 24px;
-}
-
-.skill-item {
-  display: grid;
-  grid-template-columns: 200px 1fr;
-  gap: 20px;
-
-  align-items: baseline;
-
-  font-size: 16px;
-}
-
-.skill-category {
-  font-weight: 600;
-  color: var(--text-color);
-}
-
-.skill-values {
-  color: var(--link-color);
-  line-height: 1.8;
 }
 
 
@@ -155,21 +99,14 @@
 .education-header h3 {
   margin: 0;
 
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 600;
-}
-
-.education-period {
-  font-size: 14px;
-  color: var(--sub-text-color);
-
-  white-space: nowrap;
 }
 
 .education-description {
   margin: 6px 0 0;
 
-  font-size: 16px;
+  font-size: var(--font-size-body);
   color: var(--sub-text-color);
 }
 
@@ -182,7 +119,6 @@
   gap: 16px;
 
   margin-top: 24px;
-  margin-bottom: 80px;
 }
 
 .certification-item {
@@ -194,13 +130,70 @@
 }
 
 .certification-name {
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 500;
 }
 
-.certification-date {
-  font-size: 14px;
-  color: var(--sub-text-color);
 
+/* Period & Date */
+
+.experience-period,
+.education-period,
+.certification-date {
+  font-size: var(--font-size-small);
+  font-weight: 500;
+
+  color: var(--date-color);
   white-space: nowrap;
+}
+
+
+/* Projects */
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  margin-top: 24px;
+}
+
+.project-item h3 {
+  margin: 0;
+
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.project-title {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.project-title:hover {
+  text-decoration: underline;
+}
+
+.project-summary {
+  margin: 6px 0 0;
+
+  font-size: var(--font-size-body);
+  line-height: 1.75;
+}
+
+.view-all-projects {
+  display: inline-block;
+
+  margin-top: 32px;
+  margin-bottom: 40px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.view-all-projects:hover {
+  text-decoration: underline;
 }

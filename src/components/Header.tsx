@@ -13,7 +13,6 @@ function Header() {
     const theme = isDark ? 'dark' : 'light'
 
     document.documentElement.dataset.theme = theme
-
     localStorage.setItem('theme', theme)
   }, [isDark])
 
@@ -22,11 +21,15 @@ function Header() {
       <nav className="navbar">
 
         <NavLink to="/" end className="nav-logo">
-          최원빈 / Portfolio
+          최원빈
         </NavLink>
 
+        <span className="nav-divider" aria-hidden="true">
+          |
+        </span>
+
         <NavLink to="/portfolio" className="nav-link">
-          Portfolio
+          Projects
         </NavLink>
 
         <button
