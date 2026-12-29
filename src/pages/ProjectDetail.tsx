@@ -1,8 +1,20 @@
 import { Link, useParams } from 'react-router'
+import ReactMarkdown from 'react-markdown'
+import remarkGfm from 'remark-gfm'
 
 import { projects } from '../data/projects'
 
 import './Portfolio.css'
+import './ProjectDetail.css'
+
+const markdownFiles = import.meta.glob<string>(
+  '../content/projects/*.md',
+  {
+    query: '?raw',
+    import: 'default',
+    eager: true,
+  }
+)
 
 function ProjectDetail() {
   const { projectId } = useParams()
@@ -25,6 +37,10 @@ function ProjectDetail() {
     )
   }
 
+  const markdownPath = `../content/projects/${project.id}.md`
+
+  const markdownContent = markdownFiles[markdownPath]
+
   return (
     <>
       <Link to="/portfolio" className="portfolio-title">
@@ -41,11 +57,18 @@ function ProjectDetail() {
         </p>
       )}
 
-      <section>
-        <h2>Overview</h2>
-
-        <p>{project.summary}</p>
-      </section>
+      <article className="markdown-content">
+        {markdownContent?.trim() ? (
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>
+            {markdownContent}
+          </ReactMarkdown>
+        ) : (
+          <>
+            <h2>Overview</h2>
+            <p>{project.summary}</p>
+          </>
+        )}
+      </article>
     </>
   )
 }

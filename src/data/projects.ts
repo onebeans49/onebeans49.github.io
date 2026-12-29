@@ -40,8 +40,7 @@ export const projects: Project[] = [
     title: '스마트팩토리 공정 품질 예측 시스템',
 
     summary:
-      '제조 공정 데이터를 활용한 제품별 합격 확률 예측 및 품질에 영향을 미치는 주요 공정 변수 분석',
-
+      '제조 공정 데이터 기반 제품 품질 예측 및 설명 가능한 AI(XAI)를 활용한 예측 근거 분석과 공정 조건 조정안 생성',
     period: '2024.06 - 2024.07',
 
     category: 'Machine Learning · Explainable AI',
@@ -60,26 +59,26 @@ export const projects: Project[] = [
   },
 
   {
-  id: 'newsbrief',
+    id: 'newsbrief',
 
-  title: 'NewsBrief — 한국어 뉴스 기사 요약 및 제목 생성',
+    title: 'NewsBrief — 한국어 뉴스 기사 요약 및 제목 생성',
 
-  summary:
-    '한국어 뉴스 기사 본문 또는 URL을 입력하면 핵심 내용을 요약하고 제목을 생성하는 웹 서비스 개발',
+    summary:
+      '한국어 뉴스 기사 본문 또는 URL을 입력하면 핵심 내용을 요약하고 제목을 생성하는 웹 서비스 개발',
 
-  period: '2024.10 - 2024.12',
+    period: '2024.10 - 2024.12',
 
-  category: 'Natural Language Processing · Transformer',
+    category: 'Natural Language Processing · Transformer',
 
-  technologies: [
-    'Python',
-    'PyTorch',
-    'Hugging Face',
-    'Transformers',
-    'T5',
-    'KE-T5',
-  ],
+    technologies: [
+      'Python',
+      'PyTorch',
+      'Hugging Face',
+      'Transformers',
+      'T5',
+      'KE-T5',
+    ],
 
-  featured: true,
-},
+    featured: true,
+  },
 ]
