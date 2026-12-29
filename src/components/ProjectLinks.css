@@ -1,0 +1,35 @@
+.project-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 18px;
+}
+
+.project-external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+
+  color: var(--sub-text-color);
+  text-decoration: none;
+
+  transition: color 0.2s;
+}
+
+.project-external-link:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+.project-external-link svg {
+  font-size: 17px;
+}
+
+.project-external-link svg:last-child {
+  font-size: 13px;
+}

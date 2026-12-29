@@ -1,3 +1,8 @@
+export type ProjectLink = {
+  type: 'github' | 'huggingface' | 'spaces'
+  url: string
+}
+
 export type Project = {
   id: string
   title: string
@@ -6,6 +11,7 @@ export type Project = {
   category: string
   technologies: string[]
   featured: boolean
+  links?: ProjectLink[]
 }
 
 export const projects: Project[] = [
@@ -56,6 +62,13 @@ export const projects: Project[] = [
     ],
 
     featured: true,
+
+    links: [
+      {
+        type: 'github',
+        url: 'https://github.com/onebeans49/TLOI',
+      },
+    ],
   },
 
   {
@@ -78,7 +91,67 @@ export const projects: Project[] = [
       'T5',
       'KE-T5',
     ],
+    links: [
+      {
+        type: 'spaces',
+        url: 'https://huggingface.co/spaces/onebeans/NewsBrief',
+      },
+    ],
 
     featured: true,
+  },
+
+  {
+    id: 'gaia-x',
+
+    title: 'GAIA-X — 도로 영역 분할 및 노면 균열 탐지',
+
+    summary:
+      '도로 영상에서 주행 영역을 추출하고 Semantic Segmentation 기반의 노면 균열 탐지 모델 및 앙상블 알고리즘 개발',
+
+    period: '2025.01 - 2025.04',
+
+    category: 'Computer Vision · Semantic Segmentation',
+
+    technologies: [
+      'Python',
+      'PyTorch',
+      'TensorFlow',
+      'OpenCV',
+      'YOLO11-seg',
+      'U-Net',
+      'Residual U-Net',
+      'SegFormer',
+    ],
+
+    links: [
+      {
+        type: 'huggingface',
+        url: 'https://huggingface.co/onebeans/segformer_crack_detection',
+      },
+    ],
+
+    featured: false,
+  },
+  {
+    id: 'crop-dryer',
+
+    title: '농산물 열풍건조기 운전 데이터 분석 및 건조 시간 예측',
+
+    summary:
+      '온습도 및 전력 데이터를 활용한 건조 공정 분석과 수분 배출 특성 기반 건조 시간 예측 모델 개발',
+
+    period: '2025.09 - 2025.11',
+
+    category: 'Data Analysis · Predictive Modeling',
+
+    technologies: [
+      'Python',
+      'pandas',
+      'NumPy',
+      'Matplotlib',
+    ],
+
+    featured: false,
   },
 ]

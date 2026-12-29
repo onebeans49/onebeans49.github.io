@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 
 import { projects } from '../data/projects'
+import ProjectLinks from '../components/ProjectLinks'
 
 import './Portfolio.css'
 
@@ -15,14 +16,18 @@ function Portfolio() {
             key={project.id}
             className="portfolio-item"
           >
-            <h2>
-              <Link
-                to={`/portfolio/${project.id}`}
-                className="portfolio-title"
-              >
-                {project.title}
-              </Link>
-            </h2>
+            <div className="portfolio-item-header">
+              <h2>
+                <Link
+                  to={`/portfolio/${project.id}`}
+                  className="portfolio-title"
+                >
+                  {project.title}
+                </Link>
+              </h2>
+
+              <ProjectLinks links={project.links} />
+            </div>
 
             <p className="portfolio-summary">
               {project.summary}

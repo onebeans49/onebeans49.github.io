@@ -38,10 +38,13 @@ AI Hub의 문서요약 텍스트 데이터셋 중 신문기사 데이터를 활�
 한국어 문서 요약에 특화된 T5-base 모델을 활용하여
 신문기사 데이터에 대한 추가 학습을 진행했습니다.
 
-| 구분 | Base Model |
-| --- | --- |
-| 제목 생성 | Ke-T5-small |
-| 본문 요약 | lcw99/t5-base-korean-text-summary |
+학습을 완료한 두 모델은 Hugging Face Hub에 공개했습니다.
+
+| 구분 | Base Model | Hugging Face |
+| --- | --- | --- |
+| 제목 생성 | Ke-T5-small | [keT5-news-title-gen](https://huggingface.co/onebeans/keT5-news-title-gen) |
+| 본문 요약 | T5-base-korean-text-summary | [keT5-news-summarizer](https://huggingface.co/onebeans/keT5-news-summarizer) |
+
 
 ## Training
 
@@ -83,30 +86,9 @@ Validation Loss는 0.566043에서 0.555571로 감소했습니다.
 학습한 모델은 Hugging Face Hub에 공개하고
 Hugging Face Spaces를 활용하여 웹 서비스를 구축했습니다.
 
-## Model
 
-### 1. 제목 생성 모델
-
-한국어 사전학습 모델인 Ke-T5-small을 활용하여
-기사 본문으로부터 제목을 생성하도록 Fine-tuning했습니다.
-
-### 2. 본문 요약 모델
-
-한국어 문서 요약에 특화된 T5-base 모델을 활용하여
-신문기사 데이터에 대한 추가 학습을 진행했습니다.
-
-학습을 완료한 두 모델은 Hugging Face Hub에 공개했습니다.
-
-| 구분 | Base Model | Hugging Face |
-| --- | --- | --- |
-| 제목 생성 | Ke-T5-small | [keT5-news-title-gen](https://huggingface.co/onebeans/keT5-news-title-gen) |
-| 본문 요약 | T5-base-korean-text-summary | [keT5-news-summarizer](https://huggingface.co/onebeans/keT5-news-summarizer) |
 
 ## Links
 
 - [Hugging Face — 제목 생성 모델](https://huggingface.co/onebeans/keT5-news-title-gen)
 - [Hugging Face — 본문 요약 모델](https://huggingface.co/onebeans/keT5-news-summarizer)
-- [Source Code](https://huggingface.co/spaces/onebeans/NewsBrief/tree/main)
-
-
-- [Live Demo — NewsBrief](https://huggingface.co/spaces/onebeans/NewsBrief)
