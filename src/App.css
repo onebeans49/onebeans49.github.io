@@ -23,6 +23,8 @@ section {
 
 section h2 {
   font-size: 22px;
-  border-bottom: 1px solid #eeeeee;
+  border-bottom: 1px solid var(--border-color);
   padding-bottom: 8px;
+
+  transition: border-color 0.3s;
 }

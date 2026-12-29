@@ -1,7 +1,8 @@
-
 .header {
-  background-color: #ffffff;
-  border-bottom: 1px solid #eeeeee;
+  background-color: var(--bg-color);
+  border-bottom: 1px solid var(--border-color);
+
+  transition: background-color 0.3s, border-color 0.3s;
 }
 
 .navbar {
@@ -21,7 +22,7 @@
   align-items: center;
 
   height: 100%;
-  color: #444444;
+  color: var(--link-color);
   text-decoration: none;
 
   border-bottom: 2px solid transparent;
@@ -40,9 +41,33 @@
 
 .nav-logo:hover,
 .nav-link:hover {
-  color: #087f8c;
+  color: var(--accent-color);
 }
 
 .navbar a.active {
-  border-bottom-color: #444444;
+  border-bottom-color: var(--link-color);
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+
+  background: none;
+  border: none;
+  border-radius: 50%;
+
+  color: var(--link-color);
+  font-size: 21px;
+  cursor: pointer;
+
+  transition: color 0.2s, transform 0.2s;
+}
+
+.theme-toggle:hover {
+  color: var(--accent-color);
+  transform: rotate(15deg);
 }

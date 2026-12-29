@@ -3,62 +3,62 @@ import { SiHuggingface } from 'react-icons/si'
 import './Sidebar.css'
 
 function Sidebar() {
-  return (
-    <aside className="sidebar">
+    return (
+        <aside className="sidebar">
 
-      <div className="profile-image">
-        <img
-        className="profile-image"
-        src="/profile.jpg"
-        alt="최원빈 프로필 사진"
-        />
-      </div>
+            <div className="profile-image">
+                <img
+                    className="profile-image"
+                    src="/profile.jpg"
+                    alt="최원빈 프로필 사진"
+                />
+            </div>
 
-      <h2>최원빈 (Wonbin Choi)</h2>
+            <h2>최원빈 (Wonbin Choi)</h2>
 
-      <p className="profile-job">
-        AI Engineer
-      </p>
+            <p className="profile-job">
+                AI Engineer
+            </p>
 
-      <div className="profile-links">
+            <div className="profile-links">
 
-        <div className="profile-item">
-          <FiMapPin />
-          <span>Gwangju, South Korea</span>
-        </div>
+                <div className="profile-item">
+                    <FiMapPin />
+                    <span>Gwangju, South Korea</span>
+                </div>
 
-        <a
-          className="profile-item"
-          href="mailto:onebeans49@gmail.com"
-        >
-          <FiMail />
-          <span>Email</span>
-        </a>
+                <a
+                    className="profile-item"
+                    href="mailto:onebeans49@gmail.com"
+                >
+                    <FiMail />
+                    <span>Email</span>
+                </a>
 
-        <a
-          className="profile-item"
-          href="https://github.com/onebeans49"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <FiGithub />
-          <span>GitHub</span>
-        </a>
+                <a
+                    className="profile-item"
+                    href="https://github.com/onebeans49"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <FiGithub />
+                    <span>GitHub</span>
+                </a>
 
-        <a
-          className="profile-item"
-          href="https://huggingface.co/onebeans"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <SiHuggingface />
-          <span>Hugging Face</span>
-        </a>
+                <a
+                    className="profile-item"
+                    href="https://huggingface.co/onebeans"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <SiHuggingface />
+                    <span>Hugging Face</span>
+                </a>
 
-      </div>
+            </div>
 
-    </aside>
-  )
+        </aside>
+    )
 }
 
 export default Sidebar
