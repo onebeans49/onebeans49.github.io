@@ -154,4 +154,57 @@ export const projects: Project[] = [
 
     featured: false,
   },
+  {
+    id: '3d-printer',
+
+    title: '3D 프린터 적층 공정 모니터링 시스템',
+
+    summary:
+      '열화상 및 가시광 영상 기반 적층 공정 분석과 프린터 헤드 추적을 통한 실시간 모니터링 시스템 개발',
+
+    period: '2024.06 - 2024.12',
+
+    category: 'Computer Vision · Image Processing',
+
+    technologies: [
+      'Python',
+      'OpenCV',
+      'YOLO',
+      'PyVista',
+      'Flask',
+    ],
+
+    featured: false,
+  },
+
+  {
+    id: 'safety-factory',
+
+    title: 'Safety Factory — 스마트팩토리 작업자 안전 모니터링',
+
+    summary:
+      '산업 현장 CCTV 기반 작업자 낙상, 화재, 안전장비 미착용 탐지 및 작업 차량과의 충돌 위험 분석',
+
+    period: '2024.08 - 2025.03',
+
+    category: 'Computer Vision · Industrial Safety',
+
+    technologies: [
+      'Python',
+      'PyTorch',
+      'OpenCV',
+      'YOLOv8',
+      'YOLO11',
+    ],
+
+    links: [
+      {
+        type: 'huggingface',
+        url: 'https://huggingface.co/onebeans/YOLO_safetyfactory',
+      },
+    ],
+
+    featured: false,
+  },
+
 ]
