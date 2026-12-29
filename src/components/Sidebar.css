@@ -1,0 +1,63 @@
+.sidebar {
+  position: sticky;
+  top: 40px;
+  align-self: start;
+}
+
+.profile-image {
+  width: 180px;
+  height: 180px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  background-color: #f0f2f5;
+
+  font-size: 48px;
+  font-weight: 600;
+  color: #607080;
+
+  object-fit: cover;
+}
+
+.sidebar h2 {
+  margin-top: 20px;
+  margin-bottom: 5px;
+
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.profile-job {
+  margin: 0;
+  font-size: 15px;
+  color: #666666;
+}
+
+.profile-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.profile-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 14px;
+  color: #444444;
+  text-decoration: none;
+}
+
+.profile-item svg {
+  font-size: 17px;
+}
+
+a.profile-item:hover {
+  color: #087f8c;
+  text-decoration: underline;
+}
