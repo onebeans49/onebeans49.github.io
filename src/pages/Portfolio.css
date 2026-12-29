@@ -3,11 +3,32 @@
 .portfolio-list {
   display: flex;
   flex-direction: column;
-  gap: 44px;
 
   margin-top: 36px;
   margin-bottom: 80px;
 }
+
+
+/* Project Item */
+
+.portfolio-item {
+  padding: 32px 0;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.portfolio-item:first-child {
+  padding-top: 0;
+}
+
+.portfolio-item:last-child {
+  padding-bottom: 0;
+
+  border-bottom: none;
+}
+
+
+/* Project Header */
 
 .portfolio-item-header {
   display: flex;
@@ -15,47 +36,59 @@
   flex-wrap: wrap;
 
   gap: 8px 24px;
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 
 .portfolio-item h2 {
   margin: 0;
 
-  font-size: 23px;
+  font-size: 22px;
   font-weight: 600;
   line-height: 1.5;
 }
 
+
+/* Project Title */
+
 .portfolio-title {
   color: var(--accent-color);
 
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 5px;
+  text-decoration: none;
 
   transition: color 0.2s;
 }
 
-.portfolio-title:hover {
+.portfolio-title:hover,
+.portfolio-title:focus-visible {
   color: var(--heading-color);
+
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
 }
 
-.portfolio-summary {
-  margin: 0;
 
-  font-size: 17px;
-  line-height: 1.8;
-
-  color: var(--text-color);
-}
+/* Project Period */
 
 .portfolio-period {
-  margin: 4px 0 0;
+  margin: 0 0 12px;
 
   font-size: 15px;
   font-weight: 500;
 
   color: var(--date-color);
+}
+
+
+/* Project Summary */
+
+.portfolio-summary {
+  margin: 0;
+
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: var(--text-color);
 }
 
 
@@ -67,4 +100,30 @@ main .project-detail-title {
 
   font-size: 30px;
   line-height: 1.5;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .portfolio-list {
+    margin-top: 28px;
+    margin-bottom: 60px;
+  }
+
+  .portfolio-item {
+    padding: 26px 0;
+  }
+
+  .portfolio-item h2 {
+    font-size: 20px;
+  }
+
+  .portfolio-period {
+    font-size: 14px;
+  }
+
+  .portfolio-summary {
+    font-size: 15px;
+  }
 }

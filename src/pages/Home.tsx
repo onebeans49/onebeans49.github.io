@@ -7,6 +7,7 @@ import { education, certifications } from '../data/profile'
 import './Home.css'
 
 function Home() {
+
   const featuredProjects = projects.filter(
     (project) => project.featured
   )
@@ -17,13 +18,19 @@ function Home() {
         <h1>About Me</h1>
 
         <p className="about-intro">
-          안녕하세요. AI 모델을 개발해 온 최원빈입니다.
+          안녕하세요. AI 엔지니어 최원빈입니다.
         </p>
 
         <p className="about-description">
-          이미지, 텍스트, 제조 공정 데이터 등 다양한 형태의 데이터를 다루며,
-          데이터 분석과 전처리부터 머신러닝·딥러닝 모델의 학습 및 검증,
-          응용 프로그램 개발까지 담당했습니다.
+          컴퓨터 비전, 자연어 처리, 제조 공정 데이터 분석 분야에서
+          머신러닝·딥러닝 모델을 개발해 왔습니다.
+        </p>
+
+        <p className="about-description">
+          데이터 구축과 전처리부터 모델 학습 및 검증,
+          실시간 추론 최적화까지 경험했습니다.
+          실제 운영 환경에서 마주하는 데이터 품질과 연산 자원의
+          제약을 고려하여 AI 모델을 구현해왔습니다.
         </p>
       </section>
 

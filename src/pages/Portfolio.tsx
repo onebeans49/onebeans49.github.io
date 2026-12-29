@@ -29,15 +29,15 @@ function Portfolio() {
               <ProjectLinks links={project.links} />
             </div>
 
-            <p className="portfolio-summary">
-              {project.summary}
-            </p>
-
             {project.period && (
               <p className="portfolio-period">
                 Period: {project.period}
               </p>
             )}
+
+            <p className="portfolio-summary">
+              {project.summary}
+            </p>
           </article>
         ))}
       </div>
